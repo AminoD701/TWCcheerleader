@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:42:50+08:00",
+  "updatedAt": "2026-12-14T02:10:29+08:00",
   "source": "instagram-public-page",
   "note": "Best-effort public-page snapshot. Failed profiles keep their previous successful count.",
   "profileCount": 467,
@@ -26,7 +26,7 @@
       "followers": null,
       "lastSuccess": "",
       "status": "unavailable",
-      "lastError": "HTTP Error 429: Too Many Requests"
+      "lastError": "The read operation timed out"
     },
     "_940905_": {
       "username": "_940905_",
@@ -1632,7 +1632,7 @@
       "followers": null,
       "lastSuccess": "",
       "status": "unavailable",
-      "lastError": "API+HTML failed: HTTP Error 429: Too Many Requests"
+      "lastError": "HTTP Error 429: Too Many Requests"
     },
     "bighead.58": {
       "username": "bighead.58",
@@ -2952,7 +2952,7 @@
       "followers": null,
       "lastSuccess": "",
       "status": "unavailable",
-      "lastError": "HTTP Error 429: Too Many Requests"
+      "lastError": "API+HTML failed: HTTP Error 429: Too Many Requests"
     },
     "mischguy2": {
       "username": "mischguy2",
@@ -3931,7 +3931,7 @@
       "followers": null,
       "lastSuccess": "",
       "status": "unavailable",
-      "lastError": "API+HTML failed: HTTP Error 429: Too Many Requests"
+      "lastError": "HTTP Error 429: Too Many Requests"
     },
     "tkd_han.1.8": {
       "username": "tkd_han.1.8",
