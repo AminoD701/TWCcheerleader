@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T03:50:10+08:00",
+  "updatedAt": "2026-12-16T07:35:37+08:00",
   "source": "instagram-public-page",
   "note": "Best-effort public-page snapshot. Failed profiles keep their previous successful count.",
   "profileCount": 467,
@@ -2479,7 +2479,7 @@
       "followers": null,
       "lastSuccess": "",
       "status": "unavailable",
-      "lastError": "HTTP Error 429: Too Many Requests"
+      "lastError": "API+HTML failed: HTTP Error 429: Too Many Requests"
     },
     "ccying_0330": {
       "username": "ccying_0330",
@@ -3117,7 +3117,7 @@
       "followers": null,
       "lastSuccess": "",
       "status": "unavailable",
-      "lastError": "HTTP Error 429: Too Many Requests"
+      "lastError": "API+HTML failed: HTTP Error 429: Too Many Requests"
     },
     "sweety80419": {
       "username": "sweety80419",
@@ -5009,7 +5009,7 @@
       "followers": null,
       "lastSuccess": "",
       "status": "unavailable",
-      "lastError": "API+HTML failed: HTTP Error 429: Too Many Requests"
+      "lastError": "HTTP Error 429: Too Many Requests"
     },
     "ga__hyyun": {
       "username": "ga__hyyun",
